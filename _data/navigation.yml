@@ -2,7 +2,7 @@ main:
   - title: "About"
     url: "/profile/"
   - title: "Research"
-    url: "/research-teaching/"
+    url: "/research/"
   - title: "Publications"
     url: "/publications/"
   - title: "Media"
