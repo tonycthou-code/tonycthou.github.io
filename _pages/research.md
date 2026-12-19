@@ -1,3 +1,10 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+
 ## Research Interests
 
 My research explores the intersection of **corporate finance, sustainability, innovation, and behavioral economics**, focusing on how regulatory shifts, technological advancements, and market dynamics shape corporate strategy and financial decision-making.
