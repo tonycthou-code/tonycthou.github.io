@@ -1,9 +1,13 @@
 ---
-layout: single
-title: "About Me"
 permalink: /
+title: "About"
 author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
+  - /profile/
 ---
+
 
 # Tony Chieh-Tse Hou
 
