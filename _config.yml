@@ -23,7 +23,7 @@ repository               : "tonycthou-code/tonycthou.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "image_9048206"
+  avatar           : "profile.jpg"
   name             : "Tony Chieh-Tse Hou (侯介澤)"
   pronouns         : # example: "she/her"  
   bio              : "Department of Finance, National Dong Hwa University, Taiwan (國立東華大學財務金融學系教授). Research interests include corporate finance, sustainable finance, ESG, and financial markets."
