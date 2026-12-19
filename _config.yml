@@ -15,22 +15,22 @@ name                     : &name "Tony Chieh-Tse Hou"
 description              : "Academic website of Tony Chieh-Tse Hou, Department of Finance, National Dong Hwa University, Taiwan"
 url                      : "https://tonycthou-code.github.io"
                                                           
-baseurl                  : "" 
-repository               : "tonycthou-code/tonycthou-code.github.io"
+baseurl                  : "/tonycthou.github.io" 
+repository               : "tonycthou-code/tonycthou.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           :
   name             : "Tony Chieh-Tse Hou"
   pronouns         : # example: "she/her"  
   bio              : "Department of Finance, National Dong Hwa University. Research interests include corporate finance, sustainable finance, ESG, and financial markets."
   location         : "Hualien, Taiwan"
   employer         : "National Dong Hwa University"
-  uri              : https://tonycthou-code.github.io
-  email            : 
+  uri              : "https://tonycthou-code.github.io/tonycthou.github.io/"
+  email            : "houc@gms.ndhu.edu.tw" 
 
   # Academic websites
   academia         : # URL
