@@ -21,4 +21,4 @@ Professor Hou is also actively engaged in behavioral finance research. His work 
 
 此外，侯教授長期投入行為財務學研究，聚焦於情緒、認知偏誤（cognitive biases）及認知扭曲（cognitive distortions）對個體在不確定環境下判斷與決策行為的影響。近年其研究進一步延伸至人工智慧（AI）與人類決策互動領域，探討AI演算法、智慧資訊系統及數位平台如何影響投資人行為、風險認知與財務決策績效。透過結合財務理論、行為科學、實證分析與政策實務的跨領域研究視角，侯教授持續推動永續金融、行為財務及AI驅動金融決策研究之學術發展與實務應用。
 
-[Curriculum Vitae (PDF)](https://faculty.ndhu.edu.tw/~tonycthou/Hou-CV-20240201.pdf) · [Contact]({{ "/contact/" | relative_url }})
+[Curriculum Vitae (PDF)] · [Contact]({{ "/contact/" | relative_url }})
