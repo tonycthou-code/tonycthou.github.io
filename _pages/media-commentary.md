@@ -1,10 +1,10 @@
-markdown
 ---
 layout: archive
 title: "Media & Market Commentary"
-permalink: /media-commentary/
+permalink: /media/
 author_profile: true
 ---
+
 
 {% include base_path %}
 
