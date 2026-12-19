@@ -7,13 +7,24 @@ author_profile: true
 
 {% include base_path %}
 
-## Research Interests (研究興趣)
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+
+## Research Interests
 
 We are interested in financial economics and the theory of the firm, with a focus on capital markets, financial institutions, corporate finance, corporate governance, and the economics of organizations. Our research also covers corporate social responsibility, carbon finance, and sustainability-related issues, examining how firms and markets respond to environmental challenges and regulatory changes. Additionally, we explore the roles of innovation, policy, and behavioral factors in shaping corporate decisions and financial outcomes.
 
 本研究關注財務經濟學與企業理論，涵蓋資本市場、金融機構、公司理財、公司治理及組織經濟學等領域。同時亦探討企業社會責任、碳金融與永續發展相關議題，分析企業與市場對環境挑戰及政策規範之因應。此外，亦關注創新、政策及行為因素對企業決策與財務績效之影響。
 
-**Core Focus Areas:** 綠色金融重要措施及成效 / ESG與投資 / 交通科技產業政策與發展 / 碳中和、碳權交易
+### Core Focus Areas
+* **Green Finance & Policy Effectiveness**（綠色金融重要措施及成效）
+* **ESG & Sustainable Investing**（ESG與投資）
+* **Transportation Technology Industry Policy & Development**（交通科技產業政策與發展）
+* **Carbon Neutrality & Emissions Trading**（碳中和、碳權交易）
 
 ---
 
